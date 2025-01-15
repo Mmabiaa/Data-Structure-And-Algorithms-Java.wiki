@@ -8,4 +8,4 @@ We welcome contributions! If you would like to contribute to this project, pleas
 4. Push your changes to your forked repository.
 5. Create a pull request from your branch to the main repository.
 
-Please refer to our [Pull Request Template](pull_request_template.md) when submitting your pull requests.
+Please refer to our [Pull Request Template](contributing.md) when submitting your pull requests.
